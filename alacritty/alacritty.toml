@@ -1,0 +1,79 @@
+
+# ~/.config/alacritty/alacritty.toml
+
+[window]
+dimensions = { columns = 120, lines = 35 }
+opacity = 0.92
+padding = { x = 14, y = 12 }
+dynamic_padding = true
+decorations = "Full"
+title = "Alacritty"
+
+[scrolling]
+history = 10000
+multiplier = 3
+
+[font]
+size = 12
+
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+style = "Regular"
+
+[font.bold]
+family = "JetBrainsMono Nerd Font"
+style = "Bold"
+
+[font.italic]
+family = "JetBrainsMono Nerd Font"
+style = "Italic"
+
+[cursor]
+style = { shape = "Beam", blinking = "On" }
+blink_interval = 550
+unfocused_hollow = true
+
+[colors.primary]
+background = "#101216"
+foreground = "#d8dee9"
+
+[colors.cursor]
+text = "#101216"
+cursor = "#88c0d0"
+
+[colors.selection]
+text = "#eceff4"
+background = "#3b4252"
+
+[colors.normal]
+black = "#191c24"
+red = "#bf616a"
+green = "#a3be8c"
+yellow = "#ebcb8b"
+blue = "#81a1c1"
+magenta = "#b48ead"
+cyan = "#88c0d0"
+white = "#d8dee9"
+
+[colors.bright]
+black = "#4c566a"
+red = "#d57780"
+green = "#b1c99b"
+yellow = "#f0d399"
+blue = "#8fb1d1"
+magenta = "#c39bc0"
+cyan = "#93d5df"
+white = "#eceff4"
+
+[selection]
+save_to_clipboard = true
+
+[mouse]
+hide_when_typing = true
+
+[keyboard]
+bindings = [
+  { key = "V", mods = "Control|Shift", action = "Paste" },
+  { key = "C", mods = "Control|Shift", action = "Copy" },
+  { key = "N", mods = "Control|Shift", action = "SpawnNewInstance" },
+]

@@ -6,7 +6,7 @@ echo "========================================"
 echo "Installing official Arch Linux packages"
 echo "========================================"
 
-sudo pacman -S --noconfirm ttf-jetbrains-mono-nerd fastfetch nano firefox htop kate kcalc libreoffice-fresh qbittorrent steam qemu-full virt-manager virt-viewer dnsmasq vde2 openbsd-netcat libguestfs discord dolphin dolphin-plugins
+sudo pacman -S --noconfirm ttf-jetbrains-mono-nerd fastfetch nano firefox htop kate kcalc libreoffice-fresh qbittorrent steam qemu-full virt-manager virt-viewer dnsmasq vde2 openbsd-netcat libguestfs discord dolphin dolphin-plugins alacritty
 
 echo ""
 echo "========================================"
@@ -15,6 +15,14 @@ echo "========================================"
 
 sudo systemctl enable --now libvirtd
 sudo usermod -aG libvirt "${SUDO_USER:-$USER}"
+
+echo ""
+echo "========================================"
+echo "Installing Alacritty configuration"
+echo "========================================"
+
+mkdir -p ~/.config/alacritty
+cp -f alacritty/alacritty.toml ~/.config/alacritty/alacritty.toml
 
 echo ""
 echo "========================================"
