@@ -40,7 +40,15 @@ echo "========================================"
 echo "Installing AUR packages"
 echo "========================================"
 
-yay -S --noconfirm visual-studio-code-bin brave-bin plasma6-wallpapers-smart-video-wallpaper-reborn
+yay -S --noconfirm visual-studio-code-bin brave-bin plasma6-wallpapers-smart-video-wallpaper-reborn nordvpn-bin nordvpn-gui
+
+echo ""
+echo "========================================"
+echo "Enabling NordVPN services"
+echo "========================================"
+
+sudo systemctl enable --now nordvpnd
+sudo usermod -aG nordvpn $USER
 
 echo ""
 echo "========================================"
